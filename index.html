@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123c32">
+
+    <title>اقتفاء | رحلة في محطات السيرة</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- Header -->
+
+    <header class="topbar">
+
+        <a class="brand" href="#" aria-label="اقتفاء - الرئيسية">
+
+            <span class="brand-mark">أ</span>
+
+            <span>
+                <b>اِقْتِفَاء</b>
+                <small>رحلة في محطات السيرة</small>
+            </span>
+
+        </a>
+
+        <div class="top-actions">
+
+            <div class="progress-mini">
+
+                <span>إنجازك</span>
+
+                <b id="topProgress">٠ / ٢٥</b>
+
+                <i>
+                    <em id="topProgressBar"></em>
+                </i>
+
+            </div>
+
+            <button class="sound-btn" id="soundToggle">
+                ♫ <span>الصوت</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    مغامرة معرفية تفاعلية
+                </div>
+
+                <h1>
+                    اقتفِ الأثر،
+                    <br>
+                    <em>واكتشف السيرة.</em>
+                </h1>
+
+                <p>
+                    رحلة عبر ٢٥ محطة تاريخية؛ اقرأ، فكّر،
+                    وأجب لتكشف الطريق محطةً بعد محطة.
+                </p>
+
+                <div class="hero-meta">
+
+                    <span>✦ معرفة موثوقة</span>
+                    <span>✦ تحديات قصيرة</span>
+                    <span>✦ مناسبة للأعمار ٨–١٨</span>
+
+                </div>
+
+                <button class="primary-btn" id="startBtn">
+
+                    ابدأ الرحلة
+
+                    <span>←</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- خريطة زخرفية -->
+
+            <div class="hero-art">
+
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+
+                <div class="sun-disc"></div>
+
+                <div class="land-shape land-one"></div>
+                <div class="land-shape land-two"></div>
+
+                <div class="map-compass">N</div>
+
+                <div class="map-label label-one">
+                    الحجاز
+                </div>
+
+                <div class="map-label label-two">
+                    المدينة المنورة
+                </div>
+
+                <div class="route-line"></div>
+
+                <span class="map-pin pin-one">١</span>
+                <span class="map-pin pin-two">٥</span>
+                <span class="map-pin pin-three">١٢</span>
+                <span class="map-pin pin-four">١٨</span>
+                <span class="map-pin pin-five">٢٥</span>
+
+                <div class="star star-one">✦</div>
+                <div class="star star-two">✧</div>
+                <div class="star star-three">✦</div>
+
+                <div class="art-caption">
+                    ٢٥ محطة • أثرٌ ومعرفة
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Journey Section -->
+
+        <section class="journey-shell" id="journey">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        خريطة الرحلة
+                    </div>
+
+                    <h2>طريق المعرفة</h2>
+
+                    <p>
+                        اختر المحطة المتاحة، واجمع الأوسمة
+                        مع كل إجابة صحيحة.
+                    </p>
+
+                </div>
+
+                <div class="score-card">
+
+                    <small>رصيد النقاط</small>
+
+                    <b id="scoreValue">٠</b>
+
+                    <span>نقطة</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="journey-layout">
+
+                <!-- Map -->
+
+                <div class="map-board">
+
+                    <div class="map-topline">
+
+                        <span>سجلّ المحطات</span>
+
+                        <span class="map-key">
+                            <i></i> مكتملة
+                            <i class="locked-key"></i> مقفلة
+                        </span>
+
+                    </div>
+
+
+                    <svg class="trail-svg"
+                        viewBox="0 0 700 570"
+                        preserveAspectRatio="none">
+
+                        <path d="M85 490 C145 440 220 510 270 430 S390 370 335 300 S210 220 290 175 S440 105 510 145 S615 210 600 75" />
+
+                    </svg>
+
+
+                    <div class="map-nodes" id="mapNodes"></div>
+
+
+                    <div class="map-footer">
+
+                        <span>✧ كل محطة تفتح لك بابًا جديدًا</span>
+
+                        <span>١ ← ٢٥</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Mission Panel -->
+
+                <aside class="mission-panel" id="missionPanel">
+
+                    <div class="panel-top">
+
+                        <span class="panel-kicker">
+                            المحطة التالية
+                        </span>
+
+                        <span class="lock-badge">
+                            جاهزة للاستكشاف
+                        </span>
+
+                    </div>
+
+
+                    <div class="panel-emblem">
+                        ✧
+                    </div>
+
+
+                    <h3>رحلتك تبدأ من هنا</h3>
+
+                    <p>
+                        اضغط على المحطة الأولى في الخريطة
+                        لتتعرف على قصتها وتخوض التحدي المعرفي.
+                    </p>
+
+
+                    <div class="panel-rule"></div>
+
+
+                    <div class="panel-stat">
+
+                        <span>المحطات المكتملة</span>
+
+                        <b id="panelCompleted">٠ / ٢٥</b>
+
+                    </div>
+
+
+                    <div class="panel-stat">
+
+                        <span>الأوسمة المكتسبة</span>
+
+                        <b id="panelBadges">٠ ✦</b>
+
+                    </div>
+
+
+                    <button class="secondary-btn" id="continueBtn">
+                        اكتشف أول محطة ←
+                    </button>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- Impact Section -->
+
+        <section class="impact-strip">
+
+            <div>
+
+                <span class="impact-icon">⌁</span>
+
+                <b>تعلّم نشط</b>
+
+                <small>المعلومة تتحول إلى تجربة</small>
+
+            </div>
+
+
+            <div>
+
+                <span class="impact-icon">✧</span>
+
+                <b>تدرّج محفّز</b>
+
+                <small>افتح المحطات بالتتابع</small>
+
+            </div>
+
+
+            <div>
+
+                <span class="impact-icon">◎</span>
+
+                <b>قياس للأثر</b>
+
+                <small>نتيجة وتقدّم قابلان للمتابعة</small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <span>اِقْتِفَاء</span>
+
+        <span>اللهم صلِّ وسلم على نبينا محمد</span>
+
+        <span>نموذج أولي تعليمي</span>
+
+    </footer>
+
+
+    <!-- Interactive Modal -->
+
+    <div class="modal-backdrop"
+        id="modalBackdrop"
+        aria-hidden="true">
+
+        <section class="mission-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle">
+
+            <button class="close-modal" id="closeModal">
+                ×
+            </button>
+
+            <div class="modal-progress">
+
+                <span id="modalStep">
+                    المحطة ١ من ٢٥
+                </span>
+
+                <i>
+                    <em id="modalBar"></em>
+                </i>
+
+            </div>
+
+
+            <div class="modal-content" id="modalContent"></div>
+
+        </section>
+
+    </div>
+
+
+    <div class="toast" id="toast"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html> 

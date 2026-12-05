@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#123c32">
 
-    <title>اقتفاء | رحلة في محطات السيرة</title>
+    <title>اِقْتِفَاء | اقتفِ الأثر واكتشف السيرة</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,40 +18,39 @@
 
 <body>
 
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
-
-    <!-- Header -->
+    <!-- HEADER -->
 
     <header class="topbar">
 
-        <a class="brand" href="#" aria-label="اقتفاء - الرئيسية">
-
+        <a href="#" class="brand">
             <span class="brand-mark">أ</span>
 
             <span>
                 <b>اِقْتِفَاء</b>
                 <small>رحلة في محطات السيرة</small>
             </span>
-
         </a>
+
+        <nav>
+            <a href="#journey">الرحلة</a>
+            <a href="#games">ألعاب اقتفاء</a>
+            <a href="#about">لماذا اقتفاء؟</a>
+            <a href="#progress">تقدمك</a>
+        </nav>
 
         <div class="top-actions">
 
             <div class="progress-mini">
-
                 <span>إنجازك</span>
-
                 <b id="topProgress">٠ / ٢٥</b>
 
                 <i>
                     <em id="topProgressBar"></em>
                 </i>
-
             </div>
 
             <button class="sound-btn" id="soundToggle">
-                ♫ <span>الصوت</span>
+                ♫ الصوت
             </button>
 
         </div>
@@ -61,7 +60,7 @@
 
     <main>
 
-        <!-- Hero Section -->
+        <!-- HERO -->
 
         <section class="hero">
 
@@ -79,30 +78,24 @@
                 </h1>
 
                 <p>
-                    رحلة عبر ٢٥ محطة تاريخية؛ اقرأ، فكّر،
-                    وأجب لتكشف الطريق محطةً بعد محطة.
+                    رحلة عبر ٢٥ محطة تاريخية؛ اقرأ، فكّر، وأجب
+                    لتكشف الطريق محطةً بعد محطة.
                 </p>
 
                 <div class="hero-meta">
 
-                    <span>✦ معرفة موثوقة</span>
-                    <span>✦ تحديات قصيرة</span>
-                    <span>✦ مناسبة للأعمار ٨–١٨</span>
+                    <span>معرفة موثوقة</span>
+                    <span>ألعاب تفاعلية</span>
+                    <span>تحديات معرفية</span>
 
                 </div>
 
                 <button class="primary-btn" id="startBtn">
-
-                    ابدأ الرحلة
-
-                    <span>←</span>
-
+                    ابدأ الرحلة ←
                 </button>
 
             </div>
 
-
-            <!-- خريطة زخرفية -->
 
             <div class="hero-art">
 
@@ -116,13 +109,8 @@
 
                 <div class="map-compass">N</div>
 
-                <div class="map-label label-one">
-                    الحجاز
-                </div>
-
-                <div class="map-label label-two">
-                    المدينة المنورة
-                </div>
+                <div class="map-label label-one">الحجاز</div>
+                <div class="map-label label-two">المدينة المنورة</div>
 
                 <div class="route-line"></div>
 
@@ -145,7 +133,7 @@
         </section>
 
 
-        <!-- Journey Section -->
+        <!-- JOURNEY -->
 
         <section class="journey-shell" id="journey">
 
@@ -161,8 +149,7 @@
                     <h2>طريق المعرفة</h2>
 
                     <p>
-                        اختر المحطة المتاحة، واجمع الأوسمة
-                        مع كل إجابة صحيحة.
+                        اكتشف محطات السيرة واجمع الأوسمة مع كل إجابة صحيحة.
                     </p>
 
                 </div>
@@ -182,13 +169,11 @@
 
             <div class="journey-layout">
 
-                <!-- Map -->
-
                 <div class="map-board">
 
                     <div class="map-topline">
 
-                        <span>سجلّ المحطات</span>
+                        <span>سجل المحطات</span>
 
                         <span class="map-key">
                             <i></i> مكتملة
@@ -197,31 +182,21 @@
 
                     </div>
 
+                    <svg class="trail-svg" viewBox="0 0 700 570">
 
-                    <svg class="trail-svg"
-                        viewBox="0 0 700 570"
-                        preserveAspectRatio="none">
-
-                        <path d="M85 490 C145 440 220 510 270 430 S390 370 335 300 S210 220 290 175 S440 105 510 145 S615 210 600 75" />
+                        <path d="M85 490 C145 440 220 510 270 430 S390 370 335 300 S210 220 290 175 S440 105 510 145 S615 210 600 75"/>
 
                     </svg>
 
-
                     <div class="map-nodes" id="mapNodes"></div>
 
-
                     <div class="map-footer">
-
-                        <span>✧ كل محطة تفتح لك بابًا جديدًا</span>
-
+                        <span>كل محطة تفتح لك بابًا جديدًا</span>
                         <span>١ ← ٢٥</span>
-
                     </div>
 
                 </div>
 
-
-                <!-- Mission Panel -->
 
                 <aside class="mission-panel" id="missionPanel">
 
@@ -237,40 +212,26 @@
 
                     </div>
 
-
-                    <div class="panel-emblem">
-                        ✧
-                    </div>
-
+                    <div class="panel-emblem">✧</div>
 
                     <h3>رحلتك تبدأ من هنا</h3>
 
                     <p>
-                        اضغط على المحطة الأولى في الخريطة
-                        لتتعرف على قصتها وتخوض التحدي المعرفي.
+                        اضغط على المحطة الأولى لتتعرف على قصتها
+                        وتخوض التحدي المعرفي.
                     </p>
-
 
                     <div class="panel-rule"></div>
 
-
                     <div class="panel-stat">
-
                         <span>المحطات المكتملة</span>
-
                         <b id="panelCompleted">٠ / ٢٥</b>
-
                     </div>
-
 
                     <div class="panel-stat">
-
                         <span>الأوسمة المكتسبة</span>
-
                         <b id="panelBadges">٠ ✦</b>
-
                     </div>
-
 
                     <button class="secondary-btn" id="continueBtn">
                         اكتشف أول محطة ←
@@ -283,39 +244,336 @@
         </section>
 
 
-        <!-- Impact Section -->
+        <!-- GAMES -->
 
-        <section class="impact-strip">
+        <section class="games-section" id="games">
 
-            <div>
+            <div class="section-heading light-heading">
 
-                <span class="impact-icon">⌁</span>
+                <div>
 
-                <b>تعلّم نشط</b>
+                    <div class="eyebrow">
+                        <span></span>
+                        ساحة التحديات
+                    </div>
 
-                <small>المعلومة تتحول إلى تجربة</small>
+                    <h2>ألعاب اِقْتِفَاء</h2>
+
+                    <p>
+                        اختبر ذاكرتك، واكتشف أسرار السيرة من خلال خمس تجارب مختلفة.
+                    </p>
+
+                </div>
+
+                <div class="games-badge">
+                    ٥ تجارب تفاعلية ✦
+                </div>
 
             </div>
 
 
-            <div>
+            <div class="games-grid">
 
-                <span class="impact-icon">✧</span>
+                <!-- GAME 1 -->
 
-                <b>تدرّج محفّز</b>
+                <article class="game-card">
 
-                <small>افتح المحطات بالتتابع</small>
+                    <div class="game-icon">🕵️</div>
+
+                    <span class="game-number">التحدي الأول</span>
+
+                    <h3>محقّق الأثر</h3>
+
+                    <p>
+                        أمامك أدلة تاريخية، حلّلها واكتشف اسم الغزوة
+                        أو المحطة التي تشير إليها.
+                    </p>
+
+                    <div class="game-info">
+                        <span>استنتاج</span>
+                        <span>٥ جولات</span>
+                    </div>
+
+                    <button onclick="startGame('detective')">
+                        ابدأ التحقيق ←
+                    </button>
+
+                </article>
+
+
+                <!-- GAME 2 -->
+
+                <article class="game-card">
+
+                    <div class="game-icon">⏳</div>
+
+                    <span class="game-number">التحدي الثاني</span>
+
+                    <h3>سباق الراوي</h3>
+
+                    <p>
+                        هل تستطيع الإجابة عن أكبر عدد من الأسئلة
+                        قبل انتهاء الوقت؟
+                    </p>
+
+                    <div class="game-info">
+                        <span>سرعة وتركيز</span>
+                        <span>٦٠ ثانية</span>
+                    </div>
+
+                    <button onclick="startGame('race')">
+                        ابدأ السباق ←
+                    </button>
+
+                </article>
+
+
+                <!-- GAME 3 -->
+
+                <article class="game-card">
+
+                    <div class="game-icon">🧭</div>
+
+                    <span class="game-number">التحدي الثالث</span>
+
+                    <h3>بوصلة الغزوات</h3>
+
+                    <p>
+                        اربط كل غزوة بمكانها الصحيح،
+                        واكتشف جغرافية أحداث السيرة.
+                    </p>
+
+                    <div class="game-info">
+                        <span>جغرافيا</span>
+                        <span>٥ جولات</span>
+                    </div>
+
+                    <button onclick="startGame('compass')">
+                        اتبع البوصلة ←
+                    </button>
+
+                </article>
+
+
+                <!-- GAME 4 -->
+
+                <article class="game-card">
+
+                    <div class="game-icon">🏅</div>
+
+                    <span class="game-number">التحدي الرابع</span>
+
+                    <h3>ذاكرة الرايات</h3>
+
+                    <p>
+                        اقلب البطاقات واكتشف الأزواج المتطابقة
+                        بين الغزوات ومعلوماتها.
+                    </p>
+
+                    <div class="game-info">
+                        <span>ذاكرة</span>
+                        <span>٦ أزواج</span>
+                    </div>
+
+                    <button onclick="startGame('memory')">
+                        اختبر ذاكرتك ←
+                    </button>
+
+                </article>
+
+
+                <!-- GAME 5 -->
+
+                <article class="game-card featured-game">
+
+                    <div class="game-icon">🗺️</div>
+
+                    <span class="game-number">التحدي الخامس • تجربة خاصة</span>
+
+                    <h3>سرّ الطريق</h3>
+
+                    <p>
+                        انطلق في رحلة معرفية عبر محطات الغزوات،
+                        واتخذ القرارات الصحيحة لتصل إلى نهاية الطريق.
+                    </p>
+
+                    <div class="game-info">
+                        <span>مغامرة</span>
+                        <span>٥ مراحل</span>
+                    </div>
+
+                    <button onclick="startGame('journey')">
+                        اكتشف سر الطريق ←
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY IQTIFAA -->
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        فلسفة اقتفاء
+                    </div>
+
+                    <h2>لماذا اِقْتِفَاء؟</h2>
+
+                </div>
 
             </div>
 
 
-            <div>
+            <div class="features-grid">
 
-                <span class="impact-icon">◎</span>
+                <article class="feature-card">
 
-                <b>قياس للأثر</b>
+                    <h3>قصة قبل السؤال</h3>
 
-                <small>نتيجة وتقدّم قابلان للمتابعة</small>
+                    <p>
+                        كل محطة تبدأ بقصة قصيرة، ثم سؤال يثبت المعنى
+                        بدل الحفظ المجرد.
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>طريق على الخريطة</h3>
+
+                    <p>
+                        تتبع مسيرة النبي ﷺ من مكة إلى المدينة
+                        وافتح المحطات بالتتابع.
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>معرفة موثوقة</h3>
+
+                    <p>
+                        محتوى تعليمي يستند إلى معلومات السيرة،
+                        مع مراعاة المراجعة العلمية قبل النشر.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRESS -->
+
+        <section class="progress-section" id="progress">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        سجل إنجازاتك
+                    </div>
+
+                    <h2>تقدّمك</h2>
+
+                    <p>
+                        نتائجك تُحسب أثناء الرحلة وتُحفظ على جهازك.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <b id="statCompleted">٠</b>
+                    <span>محطة مكتملة</span>
+                </div>
+
+                <div class="stat-card">
+                    <b id="statScore">٠</b>
+                    <span>إجمالي النقاط</span>
+                </div>
+
+                <div class="stat-card">
+                    <b id="statGames">٠</b>
+                    <span>ألعاب مكتملة</span>
+                </div>
+
+                <div class="stat-card">
+                    <b id="statAccuracy">٠٪</b>
+                    <span>دقة الإجابات</span>
+                </div>
+
+            </div>
+
+
+            <div class="progress-message" id="progressMessage">
+                رحلتك المعرفية تبدأ بخطوة صغيرة.
+            </div>
+
+        </section>
+
+
+        <!-- FOR SCHOOLS -->
+
+        <section class="schools-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        تجربة جماعية
+                    </div>
+
+                    <h2>للمدارس والأُسر</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <h3>لوحة المعلم</h3>
+                    <p>
+                        يتابع المعلم تقدم الطلاب والمحطات التي
+                        تحتاج إلى مراجعة.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>تحدّي الفصل والأسرة</h3>
+                    <p>
+                        رحلة جماعية تجمع النقاط وتشجع على
+                        التعلم معًا.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>رموز QR في المواقع</h3>
+                    <p>
+                        يمكن ربط المحطات مستقبلًا برموز QR
+                        لفتح محتواها مباشرة.
+                    </p>
+                </article>
 
             </div>
 
@@ -324,29 +582,28 @@
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
 
     <footer>
 
         <span>اِقْتِفَاء</span>
 
-        <span>اللهم صلِّ وسلم على نبينا محمد</span>
+        <span>
+            اللهم صلِّ وسلم على نبينا محمد ﷺ
+        </span>
 
-        <span>نموذج أولي تعليمي</span>
+        <span>
+            نموذج أولي تعليمي
+        </span>
 
     </footer>
 
 
-    <!-- Interactive Modal -->
+    <!-- STATION MODAL -->
 
-    <div class="modal-backdrop"
-        id="modalBackdrop"
-        aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop">
 
-        <section class="mission-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="modalTitle">
+        <section class="mission-modal">
 
             <button class="close-modal" id="closeModal">
                 ×
@@ -354,9 +611,7 @@
 
             <div class="modal-progress">
 
-                <span id="modalStep">
-                    المحطة ١ من ٢٥
-                </span>
+                <span id="modalStep">المحطة ١ من ٢٥</span>
 
                 <i>
                     <em id="modalBar"></em>
@@ -364,8 +619,34 @@
 
             </div>
 
-
             <div class="modal-content" id="modalContent"></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- GAME MODAL -->
+
+    <div class="modal-backdrop" id="gameBackdrop">
+
+        <section class="mission-modal game-modal">
+
+            <button class="close-modal" id="closeGame">
+                ×
+            </button>
+
+            <div class="modal-progress">
+
+                <span id="gameStep">التحدي</span>
+
+                <i>
+                    <em id="gameBar"></em>
+                </i>
+
+            </div>
+
+            <div class="modal-content" id="gameContent"></div>
 
         </section>
 
@@ -378,5 +659,4 @@
     <script src="script.js"></script>
 
 </body>
-
-</html> 
+</html>

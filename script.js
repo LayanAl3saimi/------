@@ -1,62 +1,62 @@
-// ===================================
-// بيانات محطات السيرة النبوية
-// ===================================
+// ==========================================
+// اِقْتِفَاء | البيانات الرئيسية
+// ==========================================
 
 const stations = [
 
 {
 name:"غزوة الأبواء (ودّان)",
 place:"ودّان • السنة الثانية للهجرة",
-story:"كانت من أوائل خروج النبي ﷺ في مغازيه. لم يقع فيها قتال، وعُقد فيها حلف مع بني ضمرة. تذكّر أن بعض الغزوات لم تشهد مواجهة.",
+story:"كانت من أوائل خروج النبي ﷺ في مغازيه. لم يقع فيها قتال، وعُقد فيها حلف مع بني ضمرة.",
 lesson:"التخطيط وبناء العلاقات",
 q:"هل وقع قتال في غزوة الأبواء؟",
 a:["نعم، قتال شديد","لا، لم يقع قتال","كانت في مكة"],
 correct:1,
-why:"صحيح؛ لم يقع قتال في غزوة الأبواء، وكان من أحداثها عقد حلف مع بني ضمرة."
+why:"لم يقع قتال في غزوة الأبواء."
 },
 
 {
 name:"غزوة بواط",
 place:"ناحية رضوى • السنة الثانية للهجرة",
-story:"خرج النبي ﷺ في هذه الغزوة لاعتراض عير لقريش، ثم عاد المسلمون دون قتال. وهي محطة تبيّن أهمية متابعة الأحداث والاستعداد.",
+story:"خرج النبي ﷺ في هذه الغزوة لاعتراض عير لقريش، ثم عاد المسلمون دون قتال.",
 lesson:"الاستعداد وحسن التدبير",
 q:"ما النتيجة العامة لغزوة بواط؟",
 a:["وقوع معركة كبيرة","عاد المسلمون دون قتال","فتح مكة"],
 correct:1,
-why:"أحسنت؛ عاد المسلمون دون وقوع قتال في غزوة بواط."
+why:"عاد المسلمون دون وقوع قتال."
 },
 
 {
 name:"غزوة سفوان (بدر الأولى)",
 place:"ناحية بدر • السنة الثانية للهجرة",
-story:"خرج النبي ﷺ في طلب كرز بن جابر الفهري بعد إغارته على مراعي المدينة، ولم يدركه المسلمون. وتُعرف هذه الغزوة ببدر الأولى.",
+story:"خرج النبي ﷺ في طلب كرز بن جابر الفهري بعد إغارته على مراعي المدينة. وتُعرف هذه الغزوة ببدر الأولى.",
 lesson:"حماية المجتمع",
 q:"بماذا تُعرف غزوة سفوان أيضًا؟",
 a:["بدر الأولى","بدر الموعد","غزوة تبوك"],
 correct:0,
-why:"صحيح؛ تُعرف غزوة سفوان باسم بدر الأولى."
+why:"تُعرف غزوة سفوان باسم بدر الأولى."
 },
 
 {
 name:"غزوة العُشيرة",
 place:"العُشيرة • السنة الثانية للهجرة",
-story:"خرج النبي ﷺ في هذه الغزوة في طريقه إلى ناحية ينبع، ولم يقع قتال. وترد في كتب السيرة ضمن الغزوات المبكرة.",
+story:"خرج النبي ﷺ في هذه الغزوة في طريقه إلى ناحية ينبع، ولم يقع قتال.",
 lesson:"الصبر والثبات",
 q:"هل شهدت غزوة العشيرة قتالًا؟",
 a:["نعم","لا"],
 correct:1,
-why:"صحيح؛ لم يقع قتال في غزوة العشيرة."
+why:"لم يقع قتال في غزوة العشيرة."
 },
 
 {
 name:"غزوة بدر الكبرى",
 place:"بدر • رمضان، السنة الثانية للهجرة",
-story:"كانت بدر أول مواجهة كبرى بين المسلمين وقريش، وانتهت بنصر المسلمين. وتُعد من الأحداث الفاصلة في السيرة النبوية.",
+story:"كانت بدر أول مواجهة كبرى بين المسلمين وقريش، وانتهت بنصر المسلمين.",
 lesson:"الثقة بالله والثبات",
 q:"في أي شهر وقعت غزوة بدر الكبرى؟",
 a:["رمضان","شوال","ذي الحجة"],
 correct:0,
-why:"أحسنت؛ وقعت غزوة بدر الكبرى في شهر رمضان من السنة الثانية للهجرة."
+why:"وقعت غزوة بدر الكبرى في شهر رمضان."
 },
 
 {
@@ -67,117 +67,117 @@ lesson:"التحقق والاستعداد",
 q:"ما الذي حدث في غزوة بني سليم بالكدر؟",
 a:["لم يقع قتال","تم فتح خيبر","وقعت عند مكة"],
 correct:0,
-why:"صحيح؛ لم يقع قتال في هذه الغزوة."
+why:"لم يقع قتال في هذه الغزوة."
 },
 
 {
 name:"غزوة السَّويق",
 place:"نواحي المدينة • السنة الثانية للهجرة",
-story:"كانت بعد بدر، وخرج النبي ﷺ في طلب أبي سفيان ومن معه بعد تحركهم قرب المدينة، ثم عاد المسلمون دون إدراكهم.",
+story:"كانت بعد بدر، وخرج النبي ﷺ في طلب أبي سفيان ومن معه، ثم عاد المسلمون دون إدراكهم.",
 lesson:"اليقظة وحماية المدينة",
 q:"متى كانت غزوة السويق؟",
 a:["قبل الهجرة","بعد بدر الكبرى","بعد فتح مكة"],
 correct:1,
-why:"صحيح؛ كانت غزوة السويق بعد بدر الكبرى في السنة الثانية للهجرة."
+why:"كانت غزوة السويق بعد بدر الكبرى."
 },
 
 {
 name:"غزوة ذي أَمَر (غطفان)",
 place:"نجد • السنة الثالثة للهجرة",
-story:"خرج النبي ﷺ بعد ورود أخبار عن تجمع من غطفان، ولم يقع قتال. وتُذكر ضمن الغزوات التي أظهرت يقظة المسلمين تجاه ما يهدد المدينة.",
+story:"خرج النبي ﷺ بعد ورود أخبار عن تجمع من غطفان، ولم يقع قتال.",
 lesson:"الحذر وحسن القيادة",
 q:"إلى أي جهة كانت غزوة ذي أمر؟",
 a:["نجد","الشام","اليمن"],
 correct:0,
-why:"أحسنت؛ كانت في ناحية نجد."
+why:"كانت في ناحية نجد."
 },
 
 {
 name:"غزوة بُحران",
 place:"بُحران • السنة الثالثة للهجرة",
-story:"خرج النبي ﷺ إلى ناحية بحران بعد أخبار عن تجمع، ثم عاد إلى المدينة دون قتال. وهي من الغزوات التي لم تقع فيها مواجهة.",
+story:"خرج النبي ﷺ إلى ناحية بحران بعد أخبار عن تجمع، ثم عاد إلى المدينة دون قتال.",
 lesson:"التثبت قبل اتخاذ القرار",
 q:"كيف انتهت غزوة بحران؟",
 a:["بصلح الحديبية","بالعودة دون قتال","بفتح الطائف"],
 correct:1,
-why:"صحيح؛ عاد المسلمون دون وقوع قتال."
+why:"عاد المسلمون دون وقوع قتال."
 },
 
 {
 name:"غزوة أُحد",
 place:"جبل أُحد • السنة الثالثة للهجرة",
-story:"وقعت أُحد قرب المدينة. وفيها دروس عظيمة عن أهمية الالتزام بالتوجيهات، والصبر، والتعلم من نتائج القرارات.",
+story:"وقعت أُحد قرب المدينة. وفيها دروس عن أهمية الالتزام بالتوجيهات والصبر والتعلم من نتائج القرارات.",
 lesson:"الالتزام والتعلم من التجربة",
 q:"ما الدرس الذي تؤكده أحداث أُحد؟",
 a:["ترك مواقع المسؤولية","أهمية الالتزام بالتوجيهات","عدم التخطيط"],
 correct:1,
-why:"صحيح؛ من أبرز الدروس أهمية الثبات والالتزام بالتوجيهات."
+why:"من أبرز الدروس أهمية الثبات والالتزام بالتوجيهات."
 },
 
 {
 name:"غزوة حمراء الأسد",
 place:"حمراء الأسد • السنة الثالثة للهجرة",
-story:"خرج النبي ﷺ بالمسلمين عقب أُحد لإظهار القوة واليقظة، وكانت هذه الغزوة امتدادًا لأحداث أُحد.",
+story:"خرج النبي ﷺ بالمسلمين عقب أُحد لإظهار القوة واليقظة.",
 lesson:"الشجاعة ورفع المعنويات",
 q:"جاءت حمراء الأسد بعد أي غزوة؟",
 a:["بدر","أُحد","خيبر"],
 correct:1,
-why:"أحسنت؛ جاءت حمراء الأسد بعد غزوة أُحد مباشرة."
+why:"جاءت بعد غزوة أُحد."
 },
 
 {
 name:"غزوة بني النضير",
 place:"نواحي المدينة • السنة الرابعة للهجرة",
-story:"كانت أحداث بني النضير في المدينة وما حولها، وانتهت بإجلائهم بعد نقض العهد وفق ما تذكره مصادر السيرة.",
+story:"كانت أحداث بني النضير في المدينة وما حولها، وانتهت بإجلائهم بعد نقض العهد.",
 lesson:"الوفاء بالعهود",
 q:"ما القيمة التي تبرزها هذه المحطة؟",
 a:["الوفاء بالعهود","إهمال الاتفاقات","التسرع"],
 correct:0,
-why:"صحيح؛ تبرز أهمية العهود وما يترتب على نقضها."
+why:"تبرز أهمية العهود."
 },
 
 {
 name:"غزوة ذات الرِّقاع",
 place:"نجد • السنة الرابعة أو الخامسة للهجرة",
-story:"تذكر كتب السيرة خروج النبي ﷺ إلى نجد في غزوة ذات الرقاع. وتُعرف كذلك بأحكام صلاة الخوف التي ارتبطت بأحداثها في الروايات.",
+story:"تذكر كتب السيرة خروج النبي ﷺ إلى نجد في غزوة ذات الرقاع، وترتبط بها روايات صلاة الخوف.",
 lesson:"المحافظة على الصلاة",
-q:"بأي حكم فقهي ارتبطت ذات الرقاع في روايات السيرة؟",
+q:"بأي حكم فقهي ارتبطت ذات الرقاع؟",
 a:["صلاة الاستسقاء","صلاة الخوف","صلاة العيد"],
 correct:1,
-why:"صحيح؛ ارتبطت ذات الرقاع بذكر صلاة الخوف في روايات السيرة."
+why:"ارتبطت ذات الرقاع بذكر صلاة الخوف."
 },
 
 {
 name:"غزوة بدر الموعد",
 place:"بدر • السنة الرابعة للهجرة",
-story:"خرج المسلمون إلى بدر في الموعد الذي كان قد ضُرب بعد أُحد، لكن قريشًا لم تخرج للمواجهة، فعاد المسلمون.",
+story:"خرج المسلمون إلى بدر في الموعد الذي كان قد ضُرب بعد أُحد، لكن قريشًا لم تخرج للمواجهة.",
 lesson:"الوفاء بالموعد",
-q:"لماذا سُمّيت بدر الموعد؟",
-a:["لأنها كانت في موسم الحج","لأنها ارتبطت بموعد سابق","لأنها وقعت ليلًا"],
+q:"لماذا سميت بدر الموعد؟",
+a:["لأنها في موسم الحج","لأنها ارتبطت بموعد سابق","لأنها وقعت ليلًا"],
 correct:1,
-why:"أحسنت؛ ارتبطت بموعد حدده الطرفان بعد أُحد."
+why:"ارتبطت بموعد حدده الطرفان بعد أُحد."
 },
 
 {
 name:"غزوة دومة الجندل",
 place:"دومة الجندل • السنة الخامسة للهجرة",
-story:"خرج النبي ﷺ إلى دومة الجندل بعد ورود أخبار عن تجمع وتهديد للطريق، وعاد المسلمون دون وقوع معركة كبيرة.",
-lesson:"تأمين الطرق وحماية الناس",
+story:"خرج النبي ﷺ إلى دومة الجندل بعد ورود أخبار عن تجمع وتهديد للطريق.",
+lesson:"تأمين الطرق",
 q:"ما الهدف العام من الخروج إلى دومة الجندل؟",
 a:["حماية الطرق ومواجهة التهديد","زيارة البحر","فتح الأندلس"],
 correct:0,
-why:"صحيح؛ ارتبطت الغزوة بتأمين المنطقة والطريق من التهديد."
+why:"ارتبطت الغزوة بتأمين المنطقة والطريق."
 },
 
 {
 name:"غزوة بني المصطلق (المريسيع)",
 place:"المريسيع • السنة الخامسة أو السادسة للهجرة",
-story:"وقعت هذه الغزوة عند ماء المريسيع، وتُعرف أيضًا بغزوة بني المصطلق. وترتبط بها أحداث مهمة في السيرة.",
+story:"وقعت هذه الغزوة عند ماء المريسيع، وتُعرف أيضًا بغزوة بني المصطلق.",
 lesson:"التثبت وحفظ اللسان",
 q:"ما الاسم الآخر لغزوة بني المصطلق؟",
 a:["المريسيع","الكدر","السويق"],
 correct:0,
-why:"صحيح؛ تُعرف أيضًا بغزوة المريسيع."
+why:"تُعرف أيضًا بغزوة المريسيع."
 },
 
 {
@@ -188,84 +188,84 @@ lesson:"الشورى والابتكار",
 q:"من الصحابي الذي أشار بحفر الخندق؟",
 a:["بلال بن رباح","سلمان الفارسي","أبو هريرة"],
 correct:1,
-why:"أحسنت؛ أشار سلمان الفارسي رضي الله عنه بحفر الخندق."
+why:"أشار سلمان الفارسي رضي الله عنه بحفر الخندق."
 },
 
 {
 name:"غزوة بني قريظة",
 place:"المدينة المنورة • السنة الخامسة للهجرة",
-story:"جاءت أحداث بني قريظة عقب غزوة الأحزاب، وتناولت كتب السيرة ما جرى بعد انتهاء حصار المدينة.",
+story:"جاءت أحداث بني قريظة عقب غزوة الأحزاب.",
 lesson:"المسؤولية والعهود",
 q:"عقب أي غزوة وقعت أحداث بني قريظة؟",
 a:["الأحزاب","حنين","تبوك"],
 correct:0,
-why:"صحيح؛ جاءت عقب غزوة الأحزاب."
+why:"جاءت عقب غزوة الأحزاب."
 },
 
 {
 name:"غزوة بني لِحيان",
 place:"عُسفان • السنة السادسة للهجرة",
-story:"خرج النبي ﷺ إلى بني لحيان، وكان ذلك في سياق أحداث متصلة بما وقع من اعتداء على بعض المسلمين. وتذكر المصادر أن المسلمين وصلوا إلى ديارهم ثم عادوا.",
+story:"خرج النبي ﷺ إلى بني لحيان في سياق أحداث متصلة بما وقع من اعتداء على بعض المسلمين.",
 lesson:"حفظ الحقوق",
-q:"ترتبط هذه الغزوة بأحداث أي فئة؟",
+q:"إلى من كانت الغزوة متجهة؟",
 a:["بني لحيان","بني النضير","ثقيف"],
 correct:0,
-why:"صحيح؛ كانت الغزوة متجهة إلى بني لحيان."
+why:"كانت الغزوة متجهة إلى بني لحيان."
 },
 
 {
 name:"غزوة ذي قَرَد",
 place:"قرب المدينة • السنة السادسة للهجرة",
-story:"تُعرف كذلك بغزوة الغابة، ووقعت بعد اعتداء على لقاح النبي ﷺ. وتذكرها كتب السيرة ضمن أحداث الدفاع عن ممتلكات المسلمين.",
-lesson:"نصرة المظلوم وحماية الممتلكات",
+story:"تُعرف كذلك بغزوة الغابة، ووقعت بعد اعتداء على لقاح النبي ﷺ.",
+lesson:"حماية الممتلكات",
 q:"ما الاسم الآخر لغزوة ذي قرد؟",
 a:["غزوة الغابة","غزوة العشيرة","غزوة تبوك"],
 correct:0,
-why:"أحسنت؛ تُعرف أيضًا بغزوة الغابة."
+why:"تُعرف أيضًا بغزوة الغابة."
 },
 
 {
 name:"غزوة خيبر",
 place:"خيبر • السنة السابعة للهجرة",
-story:"كانت خيبر في السنة السابعة للهجرة، وانتهت بفتح حصونها. وتُعد من المحطات البارزة في استقرار المجتمع المسلم.",
+story:"كانت خيبر في السنة السابعة للهجرة، وانتهت بفتح حصونها.",
 lesson:"الصبر وحسن التدبير",
 q:"في أي سنة هجرية كان فتح خيبر؟",
 a:["السنة الثانية","السنة الخامسة","السنة السابعة"],
 correct:2,
-why:"صحيح؛ كان فتح خيبر في السنة السابعة للهجرة."
+why:"كان فتح خيبر في السنة السابعة للهجرة."
 },
 
 {
 name:"فتح مكة",
 place:"مكة المكرمة • السنة الثامنة للهجرة",
-story:"دخل النبي ﷺ مكة في السنة الثامنة للهجرة، وكان الفتح حدثًا عظيمًا في السيرة. ومن أبرز معانيه العفو والرحمة عند المقدرة.",
+story:"دخل النبي ﷺ مكة في السنة الثامنة للهجرة، وكان الفتح حدثًا عظيمًا في السيرة. ومن أبرز معانيه العفو والرحمة.",
 lesson:"العفو والتواضع",
 q:"ما القيمة التي اشتهر بها موقف النبي ﷺ يوم فتح مكة؟",
 a:["الانتقام","العفو والرحمة","التفاخر"],
 correct:1,
-why:"أحسنت؛ من أعظم معاني فتح مكة العفو والرحمة."
+why:"من أعظم معاني فتح مكة العفو والرحمة."
 },
 
 {
 name:"غزوة حُنين",
 place:"وادي حنين • السنة الثامنة للهجرة",
-story:"وقعت حنين بعد فتح مكة، وواجه المسلمون فيها هوازن وثقيف. وتضمنت أحداثها درسًا في عدم الاغترار بالكثرة.",
+story:"وقعت حنين بعد فتح مكة، وواجه المسلمون فيها هوازن وثقيف.",
 lesson:"التوكل وعدم الاغترار بالكثرة",
 q:"ما الدرس الذي تبرزه أحداث حنين؟",
 a:["الاغترار بالكثرة","أن النصر من عند الله","ترك الأخذ بالأسباب"],
 correct:1,
-why:"صحيح؛ تذكّر أحداث حنين بأن النصر من عند الله، وألا يغتر الإنسان بالكثرة."
+why:"تذكر أحداث حنين بأن النصر من عند الله."
 },
 
 {
 name:"غزوة الطائف",
 place:"الطائف • السنة الثامنة للهجرة",
-story:"جاءت غزوة الطائف عقب حنين، وتوجه المسلمون إلى حصون ثقيف. ثم عاد النبي ﷺ والمسلمون إلى الجعرانة.",
+story:"جاءت غزوة الطائف عقب حنين، وتوجه المسلمون إلى حصون ثقيف.",
 lesson:"الصبر والتروي",
 q:"عقب أي غزوة كانت غزوة الطائف؟",
 a:["حنين","بدر","أُحد"],
 correct:0,
-why:"أحسنت؛ جاءت غزوة الطائف عقب حنين."
+why:"جاءت عقب حنين."
 },
 
 {
@@ -273,121 +273,112 @@ name:"غزوة تبوك",
 place:"تبوك • السنة التاسعة للهجرة",
 story:"كانت غزوة تبوك آخر غزوات النبي ﷺ، وخرج المسلمون في ظروف شديدة من الحر وقلة الزاد، وعُرفت أيضًا بغزوة العسرة.",
 lesson:"البذل والصبر في الشدائد",
-q:"بماذا تُعرف غزوة تبوك أيضًا؟",
+q:"بماذا تعرف غزوة تبوك أيضًا؟",
 a:["غزوة الفرقان","غزوة العسرة","غزوة الغابة"],
 correct:1,
-why:"صحيح؛ تُعرف غزوة تبوك بغزوة العسرة."
+why:"تُعرف غزوة تبوك بغزوة العسرة."
 }
 
 ];
 
 
-// ===================================
-// مواقع المحطات على الخريطة
-// ===================================
-
-const positions = [
-
-[12,84],[27,75],[43,87],[61,77],[81,84],
-[88,64],[70,59],[51,66],[31,56],[13,48],
-[25,36],[43,43],[62,34],[82,43],[88,22],
-[68,17],[47,23],[27,17],[12,27],[36,8],
-[55,8],[74,8],[91,9],[92,53],[51,91]
-
-];
-
-
-// ===================================
-// المتغيرات الأساسية
-// ===================================
+// ==========================================
+// إعدادات الموقع والتخزين
+// ==========================================
 
 const $ = id => document.getElementById(id);
 
-let completed = JSON.parse(
-    localStorage.getItem("iqtifaCompleted") || "[]"
-);
+function digits(number) {
+    return String(number).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+}
 
-let score = Number(
-    localStorage.getItem("iqtifaScore") || 0
-);
+function loadData(key, fallback) {
+    try {
+        const value = localStorage.getItem(key);
+        return value ? JSON.parse(value) : fallback;
+    } catch (error) {
+        return fallback;
+    }
+}
+
+let completed = loadData("iqtifaCompleted", []);
+let score = loadData("iqtifaScore", 0);
+let gamesCompleted = loadData("iqtifaGames", 0);
+let correctAnswers = loadData("iqtifaCorrect", 0);
+let totalAnswers = loadData("iqtifaTotal", 0);
 
 let currentIndex = 0;
-
 let soundOn = false;
-
 let audioCtx = null;
 
+function saveData() {
 
-// تحويل الأرقام إلى أرقام عربية
+    localStorage.setItem("iqtifaCompleted", JSON.stringify(completed));
 
-function digits(n) {
+    localStorage.setItem("iqtifaScore", String(score));
 
-    return String(n).replace(
-        /\d/g,
-        d => "٠١٢٣٤٥٦٧٨٩"[d]
-    );
+    localStorage.setItem("iqtifaGames", String(gamesCompleted));
+
+    localStorage.setItem("iqtifaCorrect", String(correctAnswers));
+
+    localStorage.setItem("iqtifaTotal", String(totalAnswers));
 
 }
 
 
-// ===================================
-// عرض الخريطة والتقدم
-// ===================================
+// ==========================================
+// الخريطة
+// ==========================================
 
-function render() {
+const positions = [
+
+    [12,84],[27,75],[43,87],[61,77],[81,84],
+    [88,64],[70,59],[51,66],[31,56],[13,48],
+    [25,36],[43,43],[62,34],[82,43],[88,22],
+    [68,17],[47,23],[27,17],[12,27],[36,8],
+    [55,8],[74,8],[91,9],[92,53],[51,91]
+
+];
+
+
+function renderMap() {
 
     const nodes = $("mapNodes");
 
     nodes.innerHTML = "";
 
-    stations.forEach((s,i) => {
+    stations.forEach((station, index) => {
 
-        const done = completed.includes(i);
+        const done = completed.includes(index);
 
         const available =
-            i === 0 || completed.includes(i-1);
+            index === 0 || completed.includes(index - 1);
 
-        const [x,y] = positions[i];
+        const [x, y] = positions[index];
 
-        const btn = document.createElement("button");
+        const button = document.createElement("button");
 
-        btn.className = "node " +
-            (done ? "done" : available ? "available" : "");
+        button.className = "node";
 
-        btn.style.left = x + "%";
-
-        btn.style.top = y + "%";
-
-        btn.textContent = digits(i+1);
-
-        btn.disabled = !available;
-
-        btn.title = s.name;
-
-        btn.setAttribute(
-            "aria-label",
-            s.name + (
-                done ? " مكتملة" :
-                available ? " متاحة" : " مقفلة"
-            )
-        );
-
-        if(done) {
-
-            const star = document.createElement("span");
-
-            star.className = "tiny-star";
-
-            star.textContent = "✦";
-
-            btn.append(star);
-
+        if (done) {
+            button.classList.add("done");
+        } else if (available) {
+            button.classList.add("available");
         }
 
-        btn.addEventListener("click", () => openStation(i));
+        button.style.left = x + "%";
 
-        nodes.append(btn);
+        button.style.top = y + "%";
 
+        button.textContent = digits(index + 1);
+
+        button.disabled = !available;
+
+        button.title = station.name;
+
+        button.addEventListener("click", () => openStation(index));
+
+        nodes.appendChild(button);
 
         const label = document.createElement("span");
 
@@ -397,21 +388,27 @@ function render() {
 
         label.style.top = `calc(${y}% + 25px)`;
 
-        label.textContent = s.name.replace("غزوة ","");
+        label.textContent = station.name.replace("غزوة ", "");
 
-        nodes.append(label);
+        nodes.appendChild(label);
 
     });
 
+    updateStats();
+
+}
+
+
+function updateStats() {
 
     const count = completed.length;
 
-    const pct = count / 25 * 100;
+    const percentage = Math.round(count / 25 * 100);
 
     $("topProgress").textContent =
         `${digits(count)} / ٢٥`;
 
-    $("topProgressBar").style.width = pct + "%";
+    $("topProgressBar").style.width = percentage + "%";
 
     $("scoreValue").textContent = digits(score);
 
@@ -421,40 +418,52 @@ function render() {
     $("panelBadges").textContent =
         `${digits(count)} ✦`;
 
+    $("statCompleted").textContent = digits(count);
+
+    $("statScore").textContent = digits(score);
+
+    $("statGames").textContent = digits(gamesCompleted);
+
+    const accuracy = totalAnswers === 0
+        ? 0
+        : Math.round(correctAnswers / totalAnswers * 100);
+
+    $("statAccuracy").textContent = digits(accuracy) + "%";
+
+    if (count === 25) {
+
+        $("progressMessage").textContent =
+            "رائع! أكملت جميع محطات السيرة. أنت مستكشف متميز!";
+
+    } else if (count === 0) {
+
+        $("progressMessage").textContent =
+            "رحلتك المعرفية تبدأ بخطوة صغيرة.";
+
+    } else {
+
+        $("progressMessage").textContent =
+            `أنجزت ${digits(count)} محطة من أصل ٢٥. واصل اكتشاف الأثر.`;
+
+    }
 
     $("continueBtn").textContent =
         count === 25
-        ? "شاهد إنجازك ✦"
-        : count === 0
-        ? "اكتشف أول محطة ←"
-        : "تابع من المحطة التالية ←";
-
-
-    $("missionPanel").querySelector("h3").textContent =
-        count === 25
-        ? "أتممت الرحلة!"
-        : count === 0
-        ? "رحلتك تبدأ من هنا"
-        : "أحسنت، واصل التقدّم";
-
-
-    $("missionPanel").querySelector("p").textContent =
-        count === 25
-        ? "أكملت جميع المحطات الخمس والعشرين. احتفظ بإنجازك وشارك المعرفة."
-        : count === 0
-        ? "اضغط على المحطة الأولى في الخريطة لتتعرف على قصتها وتخوض التحدي المعرفي."
-        : `أنجزت ${digits(count)} محطة. المحطة التالية بانتظارك لتضيف معرفة جديدة إلى رحلتك.`;
+            ? "شاهد إنجازك ✦"
+            : count === 0
+                ? "اكتشف أول محطة ←"
+                : "تابع من المحطة التالية ←";
 
 }
 
 
-// ===================================
-// فتح محطة
-// ===================================
+// ==========================================
+// محطات السيرة
+// ==========================================
 
-function openStation(i) {
+function openStation(index) {
 
-    if(i > 0 && !completed.includes(i-1)) {
+    if (index > 0 && !completed.includes(index - 1)) {
 
         toast("أكمل المحطة السابقة أولًا.");
 
@@ -462,16 +471,15 @@ function openStation(i) {
 
     }
 
-    currentIndex = i;
+    currentIndex = index;
 
-    const s = stations[i];
+    const station = stations[index];
 
     $("modalStep").textContent =
-        `المحطة ${digits(i+1)} من ٢٥`;
+        `المحطة ${digits(index + 1)} من ٢٥`;
 
     $("modalBar").style.width =
-        ((i+1)/25*100) + "%";
-
+        ((index + 1) / 25 * 100) + "%";
 
     $("modalContent").innerHTML = `
 
@@ -479,33 +487,29 @@ function openStation(i) {
             ✦ مِنْ مَحَطَّاتِ السِّيرَة ✦
         </div>
 
-        <h2 id="modalTitle">${s.name}</h2>
+        <h2 id="modalTitle">${station.name}</h2>
 
-        <div class="location">
-            ${s.place}
-        </div>
+        <div class="location">${station.place}</div>
 
         <div class="story-box">
-            ${s.story}
+            ${station.story}
         </div>
 
         <span class="lesson-tag">
-            القيمة المستفادة: ${s.lesson}
+            القيمة المستفادة: ${station.lesson}
         </span>
 
         <h3 class="quiz-title">
             اختبر معرفتك
         </h3>
 
-        <p style="font-size:12px;color:#78847a">
-            ${s.q}
-        </p>
+        <p>${station.q}</p>
 
         <div class="answers">
 
-            ${s.a.map((a,j) => `
-                <button class="answer-btn" data-answer="${j}">
-                    ${a}
+            ${station.a.map((answer, i) => `
+                <button class="answer-btn" data-answer="${i}">
+                    ${answer}
                 </button>
             `).join("")}
 
@@ -514,36 +518,28 @@ function openStation(i) {
         <div class="feedback" id="feedback"></div>
 
         <button class="primary-btn next-btn" id="nextStation">
-            ${i === 24 ? "إنهاء الرحلة ✦" : "المحطة التالية ←"}
+            المحطة التالية ←
         </button>
 
     `;
 
+    document.querySelectorAll(".answer-btn").forEach(button => {
 
-    document.querySelectorAll(".answer-btn").forEach(b => {
+        button.addEventListener("click", () => {
 
-        b.addEventListener("click", () =>
-            answer(Number(b.dataset.answer))
-        );
+            answerStation(Number(button.dataset.answer));
+
+        });
 
     });
 
-
     $("nextStation").addEventListener("click", () => {
 
-        if(!completed.includes(i)) {
+        closeStation();
 
-            openStation(i);
+        if (index < 24) {
 
-            return;
-
-        }
-
-        closeModal();
-
-        if(i < 24) {
-
-            openStation(i+1);
+            openStation(index + 1);
 
         } else {
 
@@ -553,134 +549,95 @@ function openStation(i) {
 
     });
 
+    if (completed.includes(index)) {
 
-    $("modalBackdrop").classList.add("show");
+        document.querySelectorAll(".answer-btn").forEach(button => {
 
-    $("modalBackdrop").setAttribute("aria-hidden","false");
+            button.disabled = true;
 
-
-    if(completed.includes(i)) {
-
-        document.querySelectorAll(".answer-btn").forEach(b => {
-            b.disabled = true;
         });
 
         $("feedback").textContent =
-            "أنجزت هذه المحطة سابقًا. يمكنك مراجعة المعلومة والانتقال للمحطة التالية.";
+            "أنجزت هذه المحطة سابقًا. يمكنك مراجعة المعلومة.";
 
         $("nextStation").classList.add("show");
 
     }
 
+    $("modalBackdrop").classList.add("show");
+
 }
 
 
-// ===================================
-// التحقق من الإجابات
-// ===================================
+function answerStation(choice) {
 
-function answer(choice) {
-
-    const s = stations[currentIndex];
+    const station = stations[currentIndex];
 
     const buttons = [
         ...document.querySelectorAll(".answer-btn")
     ];
 
-    if(buttons.some(b => b.disabled)) return;
+    if (buttons.some(button => button.disabled)) return;
 
+    buttons.forEach((button, index) => {
 
-    buttons.forEach((b,j) => {
+        button.disabled = true;
 
-        b.disabled = true;
+        if (index === station.correct) {
 
-        if(j === s.correct) {
+            button.classList.add("correct");
 
-            b.classList.add("correct");
+        } else if (index === choice) {
 
-        } else if(j === choice) {
-
-            b.classList.add("wrong");
+            button.classList.add("wrong");
 
         }
 
     });
 
+    totalAnswers++;
 
-    const good = choice === s.correct;
+    if (choice === station.correct) {
 
+        correctAnswers++;
 
-    if(good) {
-
-        if(!completed.includes(currentIndex)) {
+        if (!completed.includes(currentIndex)) {
 
             completed.push(currentIndex);
 
             score += 100;
 
-            save();
-
-            playTone(660);
-
         }
 
         $("feedback").textContent =
-            "إجابة صحيحة! +١٠٠ نقطة. " + s.why;
+            "إجابة صحيحة! +١٠٠ نقطة. " + station.why;
+
+        playTone(660);
 
     } else {
 
         $("feedback").textContent =
-            "ليست هذه الإجابة الصحيحة. " + s.why;
-
-        $("nextStation").textContent = "حاول مرة أخرى ↻";
+            "إجابة غير صحيحة. " + station.why;
 
         playTone(190);
 
     }
 
+    saveData();
 
     $("nextStation").classList.add("show");
 
-    render();
+    renderMap();
 
 }
 
 
-// ===================================
-// حفظ التقدم
-// ===================================
-
-function save() {
-
-    localStorage.setItem(
-        "iqtifaCompleted",
-        JSON.stringify(completed)
-    );
-
-    localStorage.setItem(
-        "iqtifaScore",
-        String(score)
-    );
-
-}
-
-
-// ===================================
-// إغلاق النافذة
-// ===================================
-
-function closeModal() {
+function closeStation() {
 
     $("modalBackdrop").classList.remove("show");
 
-    $("modalBackdrop").setAttribute("aria-hidden","true");
-
 }
 
-
-// ===================================
-// شاشة إكمال اللعبة
-// ===================================
 
 function showFinish() {
 
@@ -688,57 +645,738 @@ function showFinish() {
 
     $("modalBar").style.width = "100%";
 
-
     $("modalContent").innerHTML = `
 
-        <div class="complete-mark">✦</div>
+        <div class="game-result">
 
-        <h2 id="modalTitle">
-            أحسنت! أتممت اقتفاء
-        </h2>
+            <div class="result-icon">✦</div>
 
-        <p style="line-height:2;color:#617268">
+            <h2>أحسنت! أتممت اقتفاء</h2>
 
-            أنهيت المحطات الخمس والعشرين
-            وجمعت <b>${digits(score)}</b> نقطة.
+            <p>
+                أكملت المحطات الخمس والعشرين.
+                <br>
+                مجموع نقاطك: ${digits(score)}
+            </p>
 
-            <br>
+            <span class="lesson-tag">
+                وسام مستكشف السيرة
+            </span>
 
-            المعرفة أثرٌ يبقى، فشارك ما تعلمته.
+            <br><br>
 
-        </p>
+            <button class="primary-btn" onclick="closeStation()">
+                العودة إلى الخريطة
+            </button>
 
-        <span class="lesson-tag">
-            وسام مستكشف السيرة
-        </span>
-
-        <br>
-
-        <button class="primary-btn"
-            style="margin-top:24px"
-            id="finishClose">
-
-            العودة إلى الخريطة
-
-        </button>
+        </div>
 
     `;
-
-
-    $("finishClose").addEventListener("click",closeModal);
 
     $("modalBackdrop").classList.add("show");
 
 }
 
 
-// ===================================
-// الرسائل المنبثقة
-// ===================================
+// ==========================================
+// نظام الألعاب
+// ==========================================
 
-function toast(msg) {
+let activeGame = null;
 
-    $("toast").textContent = msg;
+let gameRound = 0;
+
+let gameScore = 0;
+
+let gameQuestions = [];
+
+let timerInterval = null;
+
+let timeLeft = 60;
+
+let gameFinished = false;
+
+
+const gameData = {
+
+    detective: [
+        {
+            clue: "أنا غزوة وقعت في شهر رمضان من السنة الثانية للهجرة، وكنت أول مواجهة كبرى بين المسلمين وقريش. فمن أكون؟",
+            answer: "غزوة بدر الكبرى",
+            options: ["غزوة أُحد", "غزوة بدر الكبرى", "غزوة تبوك"]
+        },
+        {
+            clue: "ارتبط اسمي بحفر الخندق، وكان سلمان الفارسي رضي الله عنه صاحب الاقتراح. فمن أكون؟",
+            answer: "غزوة الخندق",
+            options: ["غزوة الخندق", "غزوة حنين", "غزوة خيبر"]
+        },
+        {
+            clue: "أنا آخر غزوات النبي ﷺ، وعُرفت بغزوة العسرة. فمن أكون؟",
+            answer: "غزوة تبوك",
+            options: ["غزوة تبوك", "غزوة بدر", "غزوة الطائف"]
+        },
+        {
+            clue: "وقعت أحداثي عقب غزوة أُحد، وخرج المسلمون بعدها لإظهار القوة واليقظة. فمن أكون؟",
+            answer: "غزوة حمراء الأسد",
+            options: ["غزوة حمراء الأسد", "غزوة خيبر", "غزوة بدر"]
+        },
+        {
+            clue: "وقعت بعد فتح مكة، وتضمنت درسًا مهمًا في عدم الاغترار بالكثرة. فمن أكون؟",
+            answer: "غزوة حنين",
+            options: ["غزوة أُحد", "غزوة حنين", "غزوة بواط"]
+        }
+    ],
+
+    compass: [
+        {
+            clue: "أين وقعت غزوة بدر الكبرى؟",
+            answer: "بدر",
+            options: ["بدر", "تبوك", "الطائف"]
+        },
+        {
+            clue: "أين وقعت غزوة أُحد؟",
+            answer: "جبل أُحد",
+            options: ["خيبر", "جبل أُحد", "نجد"]
+        },
+        {
+            clue: "أين وقعت غزوة تبوك؟",
+            answer: "تبوك",
+            options: ["مكة", "بدر", "تبوك"]
+        },
+        {
+            clue: "أين وقعت غزوة حنين؟",
+            answer: "وادي حنين",
+            options: ["وادي حنين", "المدينة", "خيبر"]
+        },
+        {
+            clue: "أين وقعت غزوة خيبر؟",
+            answer: "خيبر",
+            options: ["تبوك", "خيبر", "الطائف"]
+        }
+    ],
+
+    race: [],
+
+    journey: [
+        {
+            clue: "وصلت إلى محطة بدر الكبرى. ما المعلومة الصحيحة التي ينبغي أن تتذكرها؟",
+            answer: "وقعت في رمضان من السنة الثانية للهجرة",
+            options: [
+                "وقعت في رمضان من السنة الثانية للهجرة",
+                "وقعت في السنة التاسعة للهجرة",
+                "وقعت بعد فتح مكة"
+            ]
+        },
+        {
+            clue: "أنت عند محطة الخندق. ما الفكرة التي ارتبطت بالدفاع عن المدينة؟",
+            answer: "حفر الخندق",
+            options: [
+                "حفر الخندق",
+                "بناء السفن",
+                "إنشاء الأسواق"
+            ]
+        },
+        {
+            clue: "وصلت إلى محطة فتح مكة. أي قيمة بارزة تتذكرها من أحداث الفتح؟",
+            answer: "العفو والرحمة",
+            options: [
+                "التفاخر",
+                "العفو والرحمة",
+                "الانتقام"
+            ]
+        },
+        {
+            clue: "أنت في محطة حنين. ما الدرس الذي ينبغي أن تتذكره؟",
+            answer: "عدم الاغترار بالكثرة",
+            options: [
+                "عدم الاغترار بالكثرة",
+                "ترك التخطيط",
+                "الاعتماد على العدد فقط"
+            ]
+        },
+        {
+            clue: "وصلت إلى نهاية الطريق عند تبوك. بماذا عُرفت هذه الغزوة؟",
+            answer: "غزوة العسرة",
+            options: [
+                "غزوة الغابة",
+                "غزوة العسرة",
+                "بدر الموعد"
+            ]
+        }
+    ]
+
+};
+
+
+// ==========================================
+// بدء لعبة
+// ==========================================
+
+function startGame(gameName) {
+
+    clearInterval(timerInterval);
+
+    activeGame = gameName;
+
+    gameRound = 0;
+
+    gameScore = 0;
+
+    gameFinished = false;
+
+    timeLeft = 60;
+
+    $("gameBackdrop").classList.add("show");
+
+    if (gameName === "memory") {
+
+        startMemoryGame();
+
+        return;
+
+    }
+
+    if (gameName === "race") {
+
+        gameQuestions = createRaceQuestions();
+
+        startTimer();
+
+    } else {
+
+        gameQuestions = [...gameData[gameName]];
+
+    }
+
+    showGameQuestion();
+
+}
+
+
+// ==========================================
+// سباق الراوي
+// ==========================================
+
+function createRaceQuestions() {
+
+    const pool = stations.map(station => ({
+
+        clue: station.q,
+
+        answer: station.a[station.correct],
+
+        options: station.a
+
+    }));
+
+    return shuffle(pool);
+
+}
+
+
+function startTimer() {
+
+    $("gameStep").textContent = "سباق الراوي";
+
+    timerInterval = setInterval(() => {
+
+        timeLeft--;
+
+        const timer = $("gameTimer");
+
+        if (timer) {
+
+            timer.textContent = digits(timeLeft);
+
+        }
+
+        if (timeLeft <= 0) {
+
+            clearInterval(timerInterval);
+
+            finishGame();
+
+        }
+
+    }, 1000);
+
+}
+
+
+// ==========================================
+// عرض سؤال اللعبة
+// ==========================================
+
+function showGameQuestion() {
+
+    if (gameRound >= gameQuestions.length) {
+
+        finishGame();
+
+        return;
+
+    }
+
+    const question = gameQuestions[gameRound];
+
+    const total = gameQuestions.length;
+
+    $("gameStep").textContent =
+        `الجولة ${digits(gameRound + 1)} من ${digits(total)}`;
+
+    $("gameBar").style.width =
+        ((gameRound + 1) / total * 100) + "%";
+
+    const timerHTML = activeGame === "race"
+        ? `<div class="timer" id="gameTimer">${digits(timeLeft)}</div>`
+        : "";
+
+    $("gameContent").innerHTML = `
+
+        <h2>${getGameTitle()}</h2>
+
+        ${timerHTML}
+
+        <p class="game-intro">
+            ${getGameDescription()}
+        </p>
+
+        <div class="game-clue">
+            ${question.clue}
+        </div>
+
+        <div class="choice-list">
+
+            ${shuffle(question.options).map(option => `
+
+                <button class="choice-btn" data-choice="${option}">
+                    ${option}
+                </button>
+
+            `).join("")}
+
+        </div>
+
+        <div class="feedback" id="gameFeedback"></div>
+
+    `;
+
+    document.querySelectorAll(".choice-btn").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            answerGame(button.dataset.choice, question.answer);
+
+        });
+
+    });
+
+}
+
+
+function getGameTitle() {
+
+    const titles = {
+
+        detective: "محقّق الأثر",
+
+        race: "سباق الراوي",
+
+        compass: "بوصلة الغزوات",
+
+        journey: "سرّ الطريق"
+
+    };
+
+    return titles[activeGame];
+
+}
+
+
+function getGameDescription() {
+
+    const descriptions = {
+
+        detective: "حلّل الأدلة واكتشف المحطة التاريخية.",
+
+        race: "أجب بسرعة قبل انتهاء الوقت.",
+
+        compass: "اختر المكان الصحيح لكل غزوة.",
+
+        journey: "اتخذ القرار المعرفي الصحيح لتكمل رحلتك."
+
+    };
+
+    return descriptions[activeGame];
+
+}
+
+
+// ==========================================
+// الإجابة عن سؤال اللعبة
+// ==========================================
+
+function answerGame(choice, correct) {
+
+    if (gameFinished) return;
+
+    const buttons = document.querySelectorAll(".choice-btn");
+
+    buttons.forEach(button => {
+
+        button.disabled = true;
+
+        if (button.dataset.choice === correct) {
+
+            button.classList.add("correct");
+
+        }
+
+        if (button.dataset.choice === choice &&
+            choice !== correct) {
+
+            button.classList.add("wrong");
+
+        }
+
+    });
+
+    totalAnswers++;
+
+    if (choice === correct) {
+
+        correctAnswers++;
+
+        gameScore += 100;
+
+        score += 100;
+
+        $("gameFeedback").textContent =
+            "إجابة صحيحة! حصلت على ١٠٠ نقطة ✦";
+
+        playTone(650);
+
+    } else {
+
+        $("gameFeedback").textContent =
+            "ليست الإجابة الصحيحة. حاول في الجولة القادمة.";
+
+        playTone(180);
+
+    }
+
+    saveData();
+
+    updateStats();
+
+    const nextButton = document.createElement("button");
+
+    nextButton.className = "primary-btn";
+
+    nextButton.textContent = "السؤال التالي ←";
+
+    nextButton.style.marginTop = "15px";
+
+    nextButton.onclick = () => {
+
+        gameRound++;
+
+        showGameQuestion();
+
+    };
+
+    $("gameContent").appendChild(nextButton);
+
+}
+
+
+// ==========================================
+// ذاكرة الرايات
+// ==========================================
+
+let memoryCards = [];
+
+let flippedCards = [];
+
+let matchedPairs = 0;
+
+let memoryMoves = 0;
+
+function startMemoryGame() {
+
+    matchedPairs = 0;
+
+    memoryMoves = 0;
+
+    flippedCards = [];
+
+    const pairs = [
+
+        ["بدر الكبرى", "رمضان • السنة الثانية"],
+
+        ["أُحد", "جبل أُحد"],
+
+        ["الخندق", "سلمان الفارسي"],
+
+        ["خيبر", "السنة السابعة"],
+
+        ["حنين", "بعد فتح مكة"],
+
+        ["تبوك", "غزوة العسرة"]
+
+    ];
+
+    memoryCards = [];
+
+    pairs.forEach((pair, index) => {
+
+        memoryCards.push({
+            id: index,
+            text: pair[0]
+        });
+
+        memoryCards.push({
+            id: index,
+            text: pair[1]
+        });
+
+    });
+
+    memoryCards = shuffle(memoryCards);
+
+    renderMemory();
+
+}
+
+
+function renderMemory() {
+
+    $("gameStep").textContent =
+        `الأزواج المكتشفة: ${digits(matchedPairs)} / ٦`;
+
+    $("gameBar").style.width =
+        (matchedPairs / 6 * 100) + "%";
+
+    $("gameContent").innerHTML = `
+
+        <h2>ذاكرة الرايات</h2>
+
+        <p class="game-intro">
+            اقلب بطاقتين في كل محاولة واكتشف العلاقة بينهما.
+        </p>
+
+        <div class="memory-grid" id="memoryGrid"></div>
+
+        <p class="feedback" id="memoryFeedback">
+            عدد المحاولات: ${digits(memoryMoves)}
+        </p>
+
+    `;
+
+    memoryCards.forEach((card, index) => {
+
+        const button = document.createElement("button");
+
+        button.className = "memory-card";
+
+        button.textContent = "✦";
+
+        button.dataset.index = index;
+
+        button.addEventListener("click", () => {
+
+            flipMemoryCard(index, button);
+
+        });
+
+        $("memoryGrid").appendChild(button);
+
+    });
+
+}
+
+
+function flipMemoryCard(index, button) {
+
+    if (button.classList.contains("matched")) return;
+
+    if (button.classList.contains("flipped")) return;
+
+    if (flippedCards.length === 2) return;
+
+    button.classList.add("flipped");
+
+    button.textContent = memoryCards[index].text;
+
+    flippedCards.push({
+        index: index,
+        button: button,
+        id: memoryCards[index].id
+    });
+
+    if (flippedCards.length === 2) {
+
+        memoryMoves++;
+
+        const first = flippedCards[0];
+
+        const second = flippedCards[1];
+
+        if (first.id === second.id) {
+
+            first.button.classList.add("matched");
+
+            second.button.classList.add("matched");
+
+            matchedPairs++;
+
+            gameScore += 100;
+
+            score += 100;
+
+            correctAnswers += 1;
+
+            totalAnswers += 1;
+
+            flippedCards = [];
+
+            saveData();
+
+            updateStats();
+
+            $("memoryFeedback").textContent =
+                "رائع! وجدت زوجًا متطابقًا ✦";
+
+            if (matchedPairs === 6) {
+
+                setTimeout(finishGame, 700);
+
+            }
+
+        } else {
+
+            totalAnswers++;
+
+            $("memoryFeedback").textContent =
+                "ليست متطابقة، حاول مرة أخرى.";
+
+            const previous = [...flippedCards];
+
+            setTimeout(() => {
+
+                previous.forEach(card => {
+
+                    card.button.classList.remove("flipped");
+
+                    card.button.textContent = "✦";
+
+                });
+
+                flippedCards = [];
+
+            }, 900);
+
+            saveData();
+
+            updateStats();
+
+        }
+
+    } else {
+
+        $("memoryFeedback").textContent =
+            "اختر البطاقة الثانية.";
+
+    }
+
+}
+
+
+// ==========================================
+// إنهاء اللعبة
+// ==========================================
+
+function finishGame() {
+
+    if (gameFinished) return;
+
+    gameFinished = true;
+
+    clearInterval(timerInterval);
+
+    gamesCompleted++;
+
+    saveData();
+
+    updateStats();
+
+    $("gameStep").textContent = "انتهى التحدي";
+
+    $("gameBar").style.width = "100%";
+
+    $("gameContent").innerHTML = `
+
+        <div class="game-result">
+
+            <div class="result-icon">✦</div>
+
+            <h2>أحسنت!</h2>
+
+            <p>
+                انتهيت من لعبة ${getGameTitle()}.
+                <br>
+                نقاطك في هذه اللعبة:
+                <b>${digits(gameScore)}</b>
+            </p>
+
+            <p>
+                مجموع إنجازك محفوظ على جهازك.
+            </p>
+
+            <button class="primary-btn" onclick="closeGame()">
+                العودة إلى الألعاب
+            </button>
+
+        </div>
+
+    `;
+
+}
+
+
+function closeGame() {
+
+    clearInterval(timerInterval);
+
+    $("gameBackdrop").classList.remove("show");
+
+}
+
+
+// ==========================================
+// أدوات مساعدة
+// ==========================================
+
+function shuffle(array) {
+
+    const result = [...array];
+
+    for (let i = result.length - 1; i > 0; i--) {
+
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [result[i], result[j]] = [result[j], result[i]];
+
+    }
+
+    return result;
+
+}
+
+
+function toast(message) {
+
+    $("toast").textContent = message;
 
     $("toast").classList.add("show");
 
@@ -746,73 +1384,74 @@ function toast(msg) {
 
         $("toast").classList.remove("show");
 
-    },2200);
+    }, 2200);
 
 }
 
 
-// ===================================
+// ==========================================
 // المؤثرات الصوتية
-// ===================================
+// ==========================================
 
-function playTone(freq) {
+function playTone(frequency) {
 
-    if(!soundOn) return;
+    if (!soundOn) return;
 
     try {
 
         audioCtx = audioCtx ||
-            new(window.AudioContext || window.webkitAudioContext)();
+            new (window.AudioContext || window.webkitAudioContext)();
 
-        const o = audioCtx.createOscillator();
+        const oscillator = audioCtx.createOscillator();
 
-        const g = audioCtx.createGain();
+        const gain = audioCtx.createGain();
 
-        o.frequency.value = freq;
+        oscillator.frequency.value = frequency;
 
-        o.connect(g);
+        oscillator.connect(gain);
 
-        g.connect(audioCtx.destination);
+        gain.connect(audioCtx.destination);
 
-        g.gain.setValueAtTime(
-            .05,
-            audioCtx.currentTime
-        );
+        gain.gain.setValueAtTime(.05, audioCtx.currentTime);
 
-        g.gain.exponentialRampToValueAtTime(
+        gain.gain.exponentialRampToValueAtTime(
             .001,
             audioCtx.currentTime + .18
         );
 
-        o.start();
+        oscillator.start();
 
-        o.stop(audioCtx.currentTime + .18);
+        oscillator.stop(audioCtx.currentTime + .18);
 
-    } catch(e) {}
+    } catch (error) {
+
+        console.log("الصوت غير متاح.");
+
+    }
 
 }
 
 
-// ===================================
-// الأزرار والأحداث
-// ===================================
+// ==========================================
+// أزرار الموقع
+// ==========================================
 
-$("startBtn").addEventListener("click",() => {
+$("startBtn").addEventListener("click", () => {
 
     $("journey").scrollIntoView({
-        behavior:"smooth"
+        behavior: "smooth"
     });
 
 });
 
 
-$("continueBtn").addEventListener("click",() => {
+$("continueBtn").addEventListener("click", () => {
 
-    const next = stations.findIndex(
-        (s,i) => !completed.includes(i)
+    const next = stations.findIndex((station, index) =>
+        !completed.includes(index)
     );
 
-    if(next === -1) {
+    if (next === -1) {
 
         showFinish();
 
@@ -825,48 +1464,66 @@ $("continueBtn").addEventListener("click",() => {
 });
 
 
-$("closeModal").addEventListener("click",closeModal);
+$("closeModal").addEventListener("click", closeStation);
+
+$("closeGame").addEventListener("click", closeGame);
 
 
-$("modalBackdrop").addEventListener("click",e => {
+$("modalBackdrop").addEventListener("click", event => {
 
-    if(e.target === $("modalBackdrop")) {
+    if (event.target === $("modalBackdrop")) {
 
-        closeModal();
+        closeStation();
 
     }
 
 });
 
 
-$("soundToggle").addEventListener("click",() => {
+$("gameBackdrop").addEventListener("click", event => {
+
+    if (event.target === $("gameBackdrop")) {
+
+        closeGame();
+
+    }
+
+});
+
+
+$("soundToggle").addEventListener("click", () => {
 
     soundOn = !soundOn;
 
-    $("soundToggle").innerHTML = soundOn
-        ? "♫ <span>الصوت يعمل</span>"
-        : "♫ <span>الصوت</span>";
+    $("soundToggle").textContent =
+        soundOn ? "♫ الصوت يعمل" : "♫ الصوت";
 
     toast(
         soundOn
-        ? "تم تشغيل المؤثرات"
-        : "تم إيقاف المؤثرات"
+            ? "تم تشغيل المؤثرات"
+            : "تم إيقاف المؤثرات"
     );
 
 });
 
 
-document.addEventListener("keydown",e => {
+document.addEventListener("keydown", event => {
 
-    if(e.key === "Escape") {
+    if (event.key === "Escape") {
 
-        closeModal();
+        closeStation();
+
+        closeGame();
 
     }
 
 });
 
 
-// تشغيل اللعبة
+// ==========================================
+// تشغيل الموقع
+// ==========================================
 
-render();
+renderMap();
+
+updateStats();
